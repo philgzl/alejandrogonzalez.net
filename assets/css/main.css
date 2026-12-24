@@ -444,7 +444,7 @@ pre code {
 /*
   Responsiveness with a dropdown menu
 */
-@media (min-width: 850px) {
+@media (min-width: 950px) {
   .dropbtn {
     display: none;
   }
@@ -452,7 +452,7 @@ pre code {
     display: none;
   }
 }
-@media (max-width: 850px) {
+@media (max-width: 950px) {
   .menu-list {
     display: none;
   }
