@@ -14,4 +14,4 @@ J'ai également partagé mes connaissances en animant des ateliers de formation 
 En l'an 2000, j'ai quitté la Colombie pour m'installer sur différents continents. Je vis actuellement en France.
 Cela m'a permis de découvrir des cultures différentes et de porter un regard personnel sur chaque lieu que j'ai connu.
 
-Avec ce site, je souhaite partager une partie de mon travail, en espérant qu'il vous plaira.
+Avec cette page, je souhaite partager une partie de mon travail, en espérant qu'il vous plaira.
