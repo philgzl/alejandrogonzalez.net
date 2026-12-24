@@ -25,3 +25,8 @@ page_gen:
     template: 'gallery'
     name: 'page'
     dir: ''
+  # French version of the gallery
+  - data: 'pictures'
+    template: 'gallery'
+    name: 'page'
+    dir: 'fr'

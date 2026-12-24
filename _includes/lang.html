@@ -1,0 +1,11 @@
+{%- comment -%} Pages under /fr/ are in French, everything else is in Spanish {%- endcomment -%}
+{%- assign url_start = page.url | slice: 0, 4 -%}
+{%- if url_start == "/fr/" -%}
+  {%- assign lang = "fr" -%}
+  {%- assign home = "/fr/" -%}
+  {%- assign other_url = page.alternate | default: "/" -%}
+{%- else -%}
+  {%- assign lang = "es" -%}
+  {%- assign home = "/" -%}
+  {%- assign other_url = page.alternate | default: "/fr/" -%}
+{%- endif -%}

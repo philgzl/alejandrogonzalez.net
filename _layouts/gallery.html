@@ -2,7 +2,7 @@
 layout: default
 support: [jquery, gallery]
 ---
-
+{% include lang.html %}
 <div id="grid">
   <div class="grid-sizer"></div>
   {% for file in page.files %}
@@ -10,7 +10,7 @@ support: [jquery, gallery]
     <a class="image-container" href="{{ page.baseurl }}/{{ page.folder }}/{{ file.name }}">
       <img class="image" src="{{ page.baseurl }}/c_scale,w_0.25/{{ page.folder }}/{{ file.name }}">
       <div class="overlay">
-        <p class="overlay-text">{{ file.title }}</p>
+        <p class="overlay-text">{% if lang == "fr" %}{{ file.title_fr }}{% else %}{{ file.title }}{% endif %}</p>
       </div>
     </a>
   </div>
@@ -57,7 +57,7 @@ support: [jquery, gallery]
     path: function() {
       let pageNumber = ( this.loadCount + 2 );
       if ( pageNumber <= {{ page.pagecount }} ) {
-        return `{{ site.baseurl }}/page${pageNumber}`;
+        return `{{ home | relative_url }}page${pageNumber}`;
       }
     },
     append: '.grid-item',

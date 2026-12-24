@@ -1,5 +1,5 @@
 menu:
-- {name: 'Sobre mí',              url: 'about'}
+- {name: 'Sobre mí',              url: 'about', name_fr: 'À propos', url_fr: 'fr/about'}
 
 social:
 - {icon: 'facebook', link:   'https://www.facebook.com/profile.php?id=100042368234791'}
