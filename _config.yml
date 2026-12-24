@@ -3,6 +3,9 @@
 # jekyll-paginate configuration
 paginate:            5
 
+# Site address, used for absolute links (sitemap, feed, SEO tags)
+url:                 https://alejandrogonzalez.net
+
 # Build settings
 markdown:            kramdown
 highlighter:         rouge
